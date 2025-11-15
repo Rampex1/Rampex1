@@ -3,7 +3,7 @@
 
 - 📚 I am a student at **McGill University**
 
-- 👨‍💻 I am currently studying **System Design**
+- 👨‍💻 I am currently learning **Neovim & Tmux**
 
 - 📄 All of my projects are available at [david-zhou-portfolio](https://david-zhou-portfolio.netlify.app/)
 
@@ -25,13 +25,6 @@
   </a>
   <a href="https://golang.org" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/>
-  </a>
-  <a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  </a>
 </p>
 
 
