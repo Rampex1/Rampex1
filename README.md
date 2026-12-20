@@ -1,30 +1,10 @@
-![Header](./github-header-image.png)
+<img src="night.svg" width="100%" alt="Hey, I'm David Zhou — Software Engineering. A pixel runner crosses the city at sunset.">
 
+<p>🎓 I am a student at <strong>McGill University</strong>.</p>
 
-- 📚 I am a student at **McGill University**
+<p>💼 Incoming at <strong>Stripe</strong> · Previously at <strong>AWS</strong></p>
 
-- 👨‍💻 I am currently learning **Neovim & Tmux**
+<p>🌐 Read more about my experience on my <a href="https://david-zhou-portfolio.netlify.app/">personal website</a>.</p>
 
-- 📄 All of my projects are available at [david-zhou-portfolio](https://david-zhou-portfolio.netlify.app/)
-
-- 📫 Reach me at **david.zhou.0110@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/david-zhou1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="david-zhou1" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/rampex" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="rampex" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-  <a href="https://golang.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/>
-</p>
-
-
+<hr>
+<p align="center"><a href="https://david-zhou-portfolio.netlify.app/">🌐 Website</a>　 ·　 <a href="https://linkedin.com/in/david-zhou1">💼 LinkedIn</a>　 ·　 <a href="mailto:david.zhou.0110@gmail.com">📬 Email</a></p>
